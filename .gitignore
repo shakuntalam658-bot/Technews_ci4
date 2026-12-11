@@ -1,1 +1,15 @@
 .env
+/vendor/
+/node_modules/
+
+/writable/cache/*
+!/writable/cache/.gitkeep
+/writable/logs/*
+!/writable/logs/.gitkeep
+/writable/session/*
+!/writable/session/.gitkeep
+/writable/debugbar/*
+
+*.log
+.DS_Store
+Thumbs.db
